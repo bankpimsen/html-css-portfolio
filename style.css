@@ -1,0 +1,66 @@
+
+:root {
+    /* declare own var */
+    --background-dark-color: rgb(51, 53, 55);
+    --font-white-color: rgb(255, 255, 255);
+    --font-light-white-color: rgb(230, 226, 226);
+    --font-gray-white-color: rgb(160, 160, 160);
+}
+    
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+body {
+    background-color: var(--background-dark-color);
+    color: var(--font-gray-white-color);
+    padding: 2rem 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 6rem;
+}
+
+p {
+    line-height: 1.5rem;
+}
+
+/* p::selection,
+h1::selection,
+h2::selection,
+h3::selection {
+    color: var(--font-color-accent);
+} */
+
+.underlay {
+    position: fixed;
+    background: #172554;
+    inset: 0;
+    opacity: 0.15;
+}
+
+header,
+main,
+footer {
+    position: relative;
+    z-index: 10;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 300px;
+}
+
+header h1,
+header h2,
+.light-text {
+    color: var(--font-light-white-color);
+}
